@@ -4,4 +4,4 @@
 
 make.fun bounty entry: https://make.fun/bounty/tiny-checkers-01-run-20261201
 
-`main.py` (<= 4,096 bytes, Python 3.13 stdlib only) is the whole engine: negamax alpha-beta + PVS, Zobrist TT, fixed node budget — never a clock — so replays match. See BUILD-LOG.md for tests.
+`main.py` (<= 4,096 bytes, Python 3.13 stdlib only) is the whole engine. See BUILD-LOG.md for tests.
